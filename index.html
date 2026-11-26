@@ -51,30 +51,24 @@
     margin: 0 auto;
     padding: 0 24px 96px;
   }
+  section {
+    padding: 48px 0;
+    border-top: 1px solid var(--border);
+  }
   .hero {
     padding: 96px 0 56px;
     text-align: center;
-  }
-  .rings {
-    width: 96px;
-    height: 96px;
   }
   .hero h1 {
     font-size: 44px;
     font-weight: 800;
     letter-spacing: 1px;
-    margin: 0 0 12px;
+    margin: 0;
     color: var(--teal);
   }
-  .hero p {
-    max-width: 480px;
-    margin: 0 auto;
-    color: var(--text-muted);
-    font-size: 17px;
-  }
-  section {
-    padding: 48px 0;
-    border-top: 1px solid var(--border);
+  .rings {
+    width: 96px;
+    height: 96px;
   }
   h2 {
     font-size: 13px;
@@ -82,11 +76,6 @@
     letter-spacing: 1.5px;
     color: var(--text-muted);
     margin-bottom: 16px;
-  }
-  .sobre p {
-    font-size: 16px;
-    color: var(--text);
-    max-width: 640px;
   }
   .app-card {
     display: flex;
@@ -134,18 +123,6 @@
   }
   .contato {
     text-align: center;
-  }
-  .contato p {
-    color: var(--text-muted);
-    font-size: 15px;
-  }
-  .contato a {
-    color: var(--teal);
-    text-decoration: none;
-    font-weight: 600;
-  }
-  .contato a:hover {
-    text-decoration: underline;
   }
   .contact-form {
     max-width: 420px;
@@ -235,17 +212,7 @@
 <main>
   <div class="hero">
     <h1>Elevz</h1>
-    <p>Uma empresa de software focada no desenvolvimento de aplicativos mobile.</p>
   </div>
-
-  <section class="sobre">
-    <h2>Sobre</h2>
-    <p>
-      A Elevz é uma empresa de software focada no desenvolvimento de aplicativos
-      mobile. Nosso trabalho é criar produtos simples, bem pensados e com atenção
-      aos detalhes — do primeiro rascunho até o que chega nas mãos de quem usa.
-    </p>
-  </section>
 
   <section class="apps">
     <h2>Apps</h2>
@@ -281,8 +248,6 @@
 
   <section class="contato">
     <h2>Contato</h2>
-    <p>Dúvidas, sugestões ou feedback: <a href="mailto:elevzapps@gmail.com">elevzapps@gmail.com</a></p>
-
     <form class="contact-form" id="contact-form">
       <div class="cf-row">
         <label for="cf-name">Nome</label>
