@@ -1,6 +1,6 @@
 (function () {
-  var CHOICE_KEY = 'passo-a-passo:lang';
-  var DISMISSED_KEY = 'passo-a-passo:lang-banner-dismissed';
+  var CHOICE_KEY = 'passo-a-passo.lang';
+  var DISMISSED_KEY = 'passo-a-passo.lang-banner-dismissed';
   var MESSAGES = {
     pt: { text: 'Esta página também está disponível em português.', action: 'Ver em português', close: 'Fechar' },
     en: { text: 'This page is also available in English.', action: 'View in English', close: 'Close' },
