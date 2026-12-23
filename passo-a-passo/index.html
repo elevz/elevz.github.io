@@ -10,198 +10,22 @@
 <meta property="og:type" content="website" />
 <meta property="og:image" content="https://elevz.github.io/passo-a-passo/img/1-home.jpg" />
 <meta name="theme-color" content="#FBF5EC" />
-<style>
-  :root {
-    color-scheme: light;
-    --bg: #FBF5EC;
-    --surface: #FFFCF8;
-    --text: #291C15;
-    --text-muted: #776559;
-    --border: #E3D9CD;
-    --primary: #CD633C;
-    --primary-tint: #FCEEE6;
-    --ink: #2B1E19;
-    --ink-foreground: #F9F4EC;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.6;
-  }
-  a { color: var(--primary); }
-  .wrap {
-    max-width: 920px;
-    margin: 0 auto;
-    padding: 0 16px;
-  }
-  .hero {
-    padding: 56px 0 48px;
-    text-align: center;
-  }
-  .logo {
-    width: 112px;
-    height: 112px;
-    display: block;
-    margin: 0 auto 24px;
-    filter: drop-shadow(0 8px 20px rgba(43, 30, 25, 0.18));
-  }
-  .hero h1 {
-    margin: 0 0 8px;
-    font-size: 40px;
-    font-weight: 800;
-    letter-spacing: -0.5px;
-  }
-  .hero p {
-    max-width: 480px;
-    margin: 0 auto 32px;
-    color: var(--text-muted);
-    font-size: 18px;
-  }
-  .play-badge {
-    display: inline-block;
-    border-radius: 12px;
-    transition: transform 0.15s ease;
-  }
-  .play-badge img {
-    display: block;
-    height: 64px;
-    width: auto;
-  }
-  .play-badge:hover { transform: translateY(-2px); }
-  .play-badge:active { transform: translateY(0); }
-  .play-badge:focus-visible {
-    outline: 3px solid var(--primary);
-    outline-offset: 2px;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .play-badge { transition: none; }
-    .play-badge:hover { transform: none; }
-  }
-  .trademark {
-    margin-top: 8px;
-    font-size: 12px;
-  }
-  section {
-    padding: 48px 0;
-    border-top: 1px solid var(--border);
-  }
-  h2 {
-    margin: 0 0 24px;
-    font-size: 13px;
-    text-transform: uppercase;
-    letter-spacing: 1.5px;
-    color: var(--primary);
-  }
-  .features {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 16px;
-  }
-  .feature {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 18px;
-    padding: 20px;
-  }
-  .feature-number {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    border-radius: 50%;
-    background: var(--primary-tint);
-    color: var(--primary);
-    font-weight: 800;
-    font-size: 14px;
-    margin-bottom: 12px;
-  }
-  .feature h3 {
-    margin: 0 0 6px;
-    font-size: 17px;
-  }
-  .feature p {
-    margin: 0;
-    color: var(--text-muted);
-    font-size: 15px;
-  }
-  .screens {
-    display: flex;
-    gap: 16px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    padding-bottom: 12px;
-    margin: 0 -16px;
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-  .screens img {
-    flex: 0 0 auto;
-    width: 216px;
-    height: auto;
-    aspect-ratio: 9 / 16;
-    border-radius: 18px;
-    border: 1px solid var(--border);
-    scroll-snap-align: center;
-    background: var(--surface);
-  }
-  .credit {
-    margin: 8px 0 0;
-    font-size: 12px;
-    color: var(--text-muted);
-  }
-  .cta {
-    text-align: center;
-  }
-  .cta p {
-    margin: 0 0 24px;
-    font-size: 20px;
-    font-weight: 700;
-  }
-  footer {
-    border-top: 1px solid var(--border);
-    padding: 32px 0 48px;
-    text-align: center;
-    font-size: 14px;
-    color: var(--text-muted);
-  }
-  footer nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px 20px;
-    margin-bottom: 12px;
-  }
-  footer a {
-    color: var(--text-muted);
-    text-decoration: none;
-  }
-  footer a:hover { color: var(--primary); }
-  @media (min-width: 760px) {
-    .screens {
-      margin: 0;
-      padding: 0;
-      overflow: visible;
-    }
-    .screens img {
-      flex: 1 1 0;
-      min-width: 0;
-      width: auto;
-    }
-  }
-  @media (max-width: 480px) {
-    .hero { padding: 40px 0 40px; }
-    .hero h1 { font-size: 32px; }
-    .hero p { font-size: 16px; }
-    .screens img { width: 180px; }
-  }
-</style>
+<link rel="canonical" href="https://elevz.github.io/passo-a-passo/" />
+<link rel="alternate" hreflang="pt-BR" href="https://elevz.github.io/passo-a-passo/" />
+<link rel="alternate" hreflang="en" href="https://elevz.github.io/passo-a-passo/en/" />
+<link rel="alternate" hreflang="es" href="https://elevz.github.io/passo-a-passo/es/" />
+<link rel="alternate" hreflang="x-default" href="https://elevz.github.io/passo-a-passo/en/" />
+<link rel="stylesheet" href="/passo-a-passo/style.css" />
+<script src="/passo-a-passo/lang.js"></script>
 </head>
 <body>
 <div class="wrap">
+  <nav class="lang-bar" aria-label="Idioma">
+    <a href="/passo-a-passo/" hreflang="pt-BR" lang="pt-BR" data-lang="pt" aria-current="page">Português</a>
+    <a href="/passo-a-passo/en/" hreflang="en" lang="en" data-lang="en">English</a>
+    <a href="/passo-a-passo/es/" hreflang="es" lang="es" data-lang="es">Español</a>
+  </nav>
+
   <main>
     <div class="hero">
       <svg class="logo" viewBox="0 0 512 512" role="img" aria-label="Logo do Passo a Passo" xmlns="http://www.w3.org/2000/svg">
@@ -210,8 +34,8 @@
       </svg>
       <h1>Passo a Passo</h1>
       <p>Crie seus próprios tutoriais em passos simples, com fotos, vídeos e áudios, e siga um passo de cada vez.</p>
-      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.passos.br">
-        <img src="img/google-play-badge.png" alt="Disponível no Google Play" width="646" height="250" />
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.passos.br&amp;hl=pt_BR">
+        <img src="/passo-a-passo/img/google-play-badge.png" alt="Disponível no Google Play" width="646" height="192" />
       </a>
     </div>
 
@@ -244,19 +68,18 @@
     <section>
       <h2>Telas</h2>
       <div class="screens">
-        <img src="img/1-home.jpg" alt="Lista de tutoriais no app" width="540" height="960" loading="lazy" />
-        <img src="img/2-detail.jpg" alt="Tutorial aberto, com a lista de passos" width="540" height="960" loading="lazy" />
-        <img src="img/3-form.jpg" alt="Edição de um passo, com fotos e áudio" width="540" height="960" loading="lazy" />
-        <img src="img/4-reading.jpg" alt="Modo leitura mostrando o primeiro passo" width="540" height="960" loading="lazy" />
-        <img src="img/5-done.jpg" alt="Tela de tutorial concluído" width="540" height="960" loading="lazy" />
+        <img src="/passo-a-passo/img/screens/pt/1.webp" alt="Lista de tutoriais no app" width="450" height="920" loading="lazy" />
+        <img src="/passo-a-passo/img/screens/pt/2.webp" alt="Tutorial aberto, com a lista de passos" width="450" height="920" loading="lazy" />
+        <img src="/passo-a-passo/img/screens/pt/3.webp" alt="Edição de um tutorial, com fotos e áudio no passo" width="450" height="920" loading="lazy" />
+        <img src="/passo-a-passo/img/screens/pt/4.webp" alt="Modo leitura mostrando o primeiro passo" width="450" height="920" loading="lazy" />
       </div>
       <p class="credit">Fotos de exemplo: Wikimedia Commons.</p>
     </section>
 
     <section class="cta">
       <p>Comece seu primeiro tutorial</p>
-      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.passos.br">
-        <img src="img/google-play-badge.png" alt="Disponível no Google Play" width="646" height="250" />
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.passos.br&amp;hl=pt_BR">
+        <img src="/passo-a-passo/img/google-play-badge.png" alt="Disponível no Google Play" width="646" height="192" />
       </a>
     </section>
   </main>
